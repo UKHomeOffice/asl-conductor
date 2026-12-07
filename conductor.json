@@ -223,7 +223,7 @@
     },
     {
       "name": "html-pdf-converter",
-      "image": "quay.io/ukhomeofficedigital/aspel-html-pdf-converter:v1.0.0",
+      "image": "quay.io/ukhomeofficedigital/aspel-html-pdf-converter:e464134cf5d477342076a7318d1512c9ba726e86",
       "network": "asl",
       "env": {
         "BODY_SIZE_LIMIT": "5mb"
